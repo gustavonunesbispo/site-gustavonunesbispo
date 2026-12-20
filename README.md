@@ -4,7 +4,7 @@
 
 Site pessoal: uma landing page em preto e branco com skills, clientes e contato.
 
-**No ar:** https://site-gustavonunesbispo.vercel.app
+**No ar:** https://gustavonunesbispo.vercel.app
 
 ## Tecnologias
 
