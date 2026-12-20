@@ -1,6 +1,8 @@
 # Gustavo Nunes Bispo
 
-Site pessoal: uma landing page em preto e branco com serviços, clientes e contato.
+**Editor & Filmmaker.** Skills extras: gerenciador de anúncios e designer.
+
+Site pessoal: uma landing page em preto e branco com skills, clientes e contato.
 
 ## Tecnologias
 

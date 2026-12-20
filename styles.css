@@ -45,6 +45,13 @@ h1 {
   line-height: 0.9;
 }
 
+.hero p {
+  font-size: clamp(1.75rem, 4vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
 /* Seções */
 section {
   display: grid;
@@ -60,18 +67,9 @@ h2 {
   font-weight: 400;
 }
 
-.services {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
-}
-
-dt {
-  margin-bottom: 0.75rem;
-  font-size: clamp(1.75rem, 3.2vw, 3rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
+.skills {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.4;
 }
 
 /* Links */
@@ -122,14 +120,41 @@ a:focus-visible {
   border: 1px solid var(--white);
 }
 
-@media (max-width: 720px) {
-  section {
-    grid-template-columns: 1fr;
-  }
+/* Botão fixo do WhatsApp */
+.whatsapp {
+  position: fixed;
+  right: calc(1.25rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1.25rem + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 2px solid var(--black);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--black);
 }
 
-@media (max-width: 480px) {
-  .services {
+.whatsapp svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  fill: currentColor;
+}
+
+.whatsapp:hover,
+.whatsapp:focus-visible {
+  border-color: var(--white);
+  background: var(--black);
+  color: var(--white);
+}
+
+/* Espaço para o botão não cobrir os contatos no fim da página */
+main {
+  padding-bottom: 4rem;
+}
+
+@media (max-width: 720px) {
+  section {
     grid-template-columns: 1fr;
   }
 }
