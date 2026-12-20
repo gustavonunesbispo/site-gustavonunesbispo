@@ -4,6 +4,8 @@
 
 Site pessoal: uma landing page em preto e branco com skills, clientes e contato.
 
+**No ar:** https://site-gustavonunesbispo.vercel.app
+
 ## Tecnologias
 
 - HTML e CSS puros, sem framework, sem dependências e sem etapa de build
